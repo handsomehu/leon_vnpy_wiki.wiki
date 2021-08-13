@@ -6,7 +6,7 @@
 ## --导出collection：
 ### mongoexport  -d VnTrader_1Min_Db -c j2009 -o ./j2009.json
 ## --导出collection：
-### mongoimport -d VnTrader_1Min_Db -c j2009 --file ./j2009.json
+### mongoimport -d VnTrader_1Min_Db --drop -c j2009 --file ./j2009.json
 # MongoDB 日志与内存磁盘管理：
 ## MongoDB释放磁盘空间：
 ### ->mongo------use VnTrader_1Min_DB ------db.repairDatabase()
