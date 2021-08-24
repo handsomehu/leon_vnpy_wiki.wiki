@@ -21,3 +21,9 @@
 # Linux Zip:
 ## $ zip -r myfile.zip ./*            unzip -o -d /home/sunny myfile.zip
 # Memo Need to change the cover command of DT common, should use abs rather than self.pos
+
+# SSH and Mongo Stuff
+mongoexport -d VnTrader_1Min_Db -c sc2110 -o ./sc2110.json
+mongoimport -d VnTrader_1Min_Db --drop -c sc2110 --file ./sc2110.json
+ssh-keygen -t ed25519 -C "leonzh18@hotmail.com"
+git remote set-url origin git@github.com:handsomehu/vnpy192.git
