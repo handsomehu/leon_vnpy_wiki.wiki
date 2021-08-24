@@ -25,5 +25,5 @@
 # SSH and Mongo Stuff
 mongoexport -d VnTrader_1Min_Db -c sc2110 -o ./sc2110.json
 mongoimport -d VnTrader_1Min_Db --drop -c sc2110 --file ./sc2110.json
-ssh-keygen -t ed25519 -C "leonzh18@hotmail.com"
+ssh-keygen -t ed25519 -C "my@hotmail.com"
 git remote set-url origin git@github.com:handsomehu/vnpy192.git
