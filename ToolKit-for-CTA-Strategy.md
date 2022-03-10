@@ -1,4 +1,9 @@
 # MongoDB 备份恢复：
+## --备份指定库
+### mongodump -d <database_name> -o <directory_backup>
+## --备份指定库
+### mongorestore -d <database_name> <directory_backup>
+
 ## --备份所有库
 ### mongodump  -u  superuser -p 123456 --authenticationDatabase admin  --port 27017 -o /root/bak 
 ## --恢复所有库：
